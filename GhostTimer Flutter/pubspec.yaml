@@ -1,0 +1,34 @@
+name: ghost_timer
+description: GhostTimer - Cross-platform Timer, Stopwatch & Clock (Windows & Android).
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  audioplayers: ^6.0.0
+  shared_preferences: ^2.3.2
+  window_manager: ^0.4.2
+  hotkey_manager: ^0.2.3
+  flutter_local_notifications: ^17.2.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/sounds/
+  fonts:
+    - family: DS-Digital
+      fonts:
+        - asset: assets/fonts/DS-DIGI.TTF
+        - asset: assets/fonts/DS-DIGIB.TTF
+          weight: 700
+        - asset: assets/fonts/DS-DIGII.TTF
+          style: italic
